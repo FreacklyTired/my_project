@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "question": "Какая игра считается первой в истории видеоигр?",
+    "options": ["Pong", "Tetris", "Tennis for Two", "Space Invaders"],
+    "correct": 2,
+    "image": "img1.jpg"
+  },
+  {
+    "id": 2,
+    "question": "В какой игре нужно строить и выживать в мире из кубиков?",
+    "options": ["Roblox", "Minecraft", "Terraria", "Fortnite"],
+    "correct": 1,
+    "image": "img2.jpg"
+  },
+  {
+    "id": 3,
+    "question": "Как называется главный герой серии игр The Legend of Zelda?",
+    "options": ["Зельда", "Линк", "Марио", "Кирби"],
+    "correct": 1,
+    "image": "img3.jpg"
+  },
+  {
+    "id": 4,
+    "question": "Какая компания создала игру Fortnite?",
+    "options": ["Valve", "Epic Games", "Blizzard", "Rockstar"],
+    "correct": 1,
+    "image": "img4.jpg"
+  },
+  {
+    "id": 5,
+    "question": "В какой игре персонаж по имени Крипер взрывается рядом с игроком?",
+    "options": ["Minecraft", "Among Us", "Roblox", "Terraria"],
+    "correct": 0,
+    "image": "img5.jpg"
+  },
+  {
+    "id": 6,
+    "question": "Какая игра стала самой продаваемой в истории?",
+    "options": ["GTA V", "Minecraft", "Tetris", "Wii Sports"],
+    "correct": 1,
+    "image": "img1.jpg"
+  },
+  {
+    "id": 7,
+    "question": "Кто главный герой серии игр Super Mario?",
+    "options": ["Луиджи", "Соник", "Марио", "Крэш"],
+    "correct": 2,
+    "image": "img2.jpg"
+  },
+  {
+    "id": 8,
+    "question": "Какая игра про космос и выживание среди предателей?",
+    "options": ["Among Us", "Astroneer", "No Man's Sky", "Starfield"],
+    "correct": 0,
+    "image": "img3.jpg"
+  },
+  {
+    "id": 9,
+    "question": "В какой игре есть персонаж Соник?",
+    "options": ["Sonic the Hedgehog", "Crash Bandicoot", "Rayman", "Spyro"],
+    "correct": 0,
+    "image": "img4.jpg"
+  },
+  {
+    "id": 10,
+    "question": "Какая компания разработала GTA V?",
+    "options": ["Ubisoft", "Rockstar Games", "EA", "Activision"],
+    "correct": 1,
+    "image": "img5.jpg"
+  }
+]

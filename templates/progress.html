@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Прогресс</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Твой результат</h1>
+        <p class="result">Правильных ответов: <strong>{{ score }}</strong> из {{ total }}</p>
+        <a href="/"><button>На главную</button></a>
+        <a href="/app"><button>Пройти ещё раз</button></a>
+    </div>
+</body>
+</html>
